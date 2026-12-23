@@ -189,7 +189,7 @@ $$
 \end{aligned}
 $$
 
-Second equation follows from same argument as above for $\sum^n_{i=1} X_i Y_i - \bar{X}\bar{Y}$ and observing that $\bar{U} = 0$.
+Second equation follows from same argument as above for $\sum^n_{i=1} X_i Y_i - n \bar{X}\bar{Y}$ and observing that $\bar{U} = 0$.
 
 
 ---

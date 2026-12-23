@@ -12,7 +12,7 @@ After working through this topic, you should be able to:
 Video with English subtitles:
 
 <iframe
-  src="https://electure.uni-bonn.de/paella7/ui/watch.html?id=176954c0-e2e7-4887-bbb3-9b0c3edef294"
+  src="https://electure.uni-bonn.de/play/176954c0-e2e7-4887-bbb3-9b0c3edef294"
   width="640"
   height="360"
   frameborder="0"
@@ -26,7 +26,7 @@ Video with German subtitles:
 *(turn subtitles on in the bottom right corner of the video)*
 
 <iframe
-  src="https://electure.uni-bonn.de/paella7/ui/watch.html?id=5c8cd1d0-536a-413c-a760-a055a369f435"
+  src="https://electure.uni-bonn.de/play/5c8cd1d0-536a-413c-a760-a055a369f435"
   width="640"
   height="360"
   frameborder="0"
